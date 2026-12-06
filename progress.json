@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T21:37:52.101Z",
+  "generated_at": "2026-12-06T21:46:22.983Z",
   "items": {
     "problem:3": {
       "kind": "problem",
@@ -235,6 +235,19 @@
       "path": "math/0016-eigendecomposition-and-svd",
       "first_solved_at": "2026-12-06T21:38:06.128Z",
       "last_pushed_at": "2026-12-06T21:38:06.128Z"
+    },
+    "intuition:math-or-memory": {
+      "kind": "intuition",
+      "id": "math-or-memory",
+      "title": "Is it the math or the memory?",
+      "difficulty": "easy",
+      "category": "Graphs, noise and speed",
+      "url": "https://www.deep-ml.com/intuition/math-or-memory",
+      "path": "intuition/math-or-memory-is-it-the-math-or-the-memory",
+      "first_solved_at": "2026-12-06T21:46:38.006Z",
+      "last_pushed_at": "2026-12-06T21:46:38.006Z",
+      "language": "python",
+      "lines": 4
     }
   }
 }
