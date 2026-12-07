@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**22** solved · 7 problems · 0 labs · 7 math · 8 intuition
+**23** solved · 7 problems · 0 labs · 8 math · 8 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -27,6 +27,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Derivatives and Gradients](https://www.deep-ml.com/math-problems/1) | easy | 2026-12-06 | [solution](math/0001-derivatives-and-gradients) |
 | [Descriptive Statistics](https://www.deep-ml.com/math-problems/18) | easy | 2026-12-06 | [solution](math/0018-descriptive-statistics) |
 | [Probability Fundamentals](https://www.deep-ml.com/math-problems/19) | easy | 2026-12-06 | [solution](math/0019-probability-fundamentals) |
+| [Covariance and Correlation](https://www.deep-ml.com/math-problems/17) | medium | 2026-12-07 | [solution](math/0017-covariance-and-correlation) |
 | [Determinants and Trace](https://www.deep-ml.com/math-problems/11) | medium | 2026-12-07 | [solution](math/0011-determinants-and-trace) |
 | [Limits of 0/0 Forms and L'Hôpital's Rule](https://www.deep-ml.com/math-problems/961) | medium | 2026-12-06 | [solution](math/0961-limits-of-0-0-forms-and-l-h-pital-s-rule) |
 | [Matrix Multiplication](https://www.deep-ml.com/math-problems/10) | medium | 2026-12-06 | [solution](math/0010-matrix-multiplication) |
