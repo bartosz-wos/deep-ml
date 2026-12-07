@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T19:28:07.292Z",
+  "generated_at": "2026-12-07T19:34:45.841Z",
   "items": {
     "problem:3": {
       "kind": "problem",
@@ -283,6 +283,17 @@
       "path": "math/0017-covariance-and-correlation",
       "first_solved_at": "2026-12-07T19:28:23.811Z",
       "last_pushed_at": "2026-12-07T19:28:23.811Z"
+    },
+    "math:7": {
+      "kind": "math",
+      "id": "7",
+      "title": "Vector Operations",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/math-problems/7",
+      "path": "math/0007-vector-operations",
+      "first_solved_at": "2026-12-07T19:35:02.473Z",
+      "last_pushed_at": "2026-12-07T19:35:02.473Z"
     }
   }
 }
