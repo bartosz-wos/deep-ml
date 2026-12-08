@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**30** solved · 10 problems · 1 labs · 10 math · 9 intuition
+**31** solved · 11 problems · 1 labs · 10 math · 9 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -22,6 +22,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Single Neuron](https://www.deep-ml.com/problems/24) | easy | 2026-12-06 | [solution](problems/0024-single-neuron) |
 | [Transpose of a Matrix](https://www.deep-ml.com/problems/2) | easy | 2026-12-08 | [solution](problems/0002-transpose-of-a-matrix) |
 | [Vector Element-wise Sum](https://www.deep-ml.com/problems/121) | easy | 2026-12-07 | [solution](problems/0121-vector-element-wise-sum) |
+| [Matrix times Matrix ](https://www.deep-ml.com/problems/9) | medium | 2026-12-08 | [solution](problems/0009-matrix-times-matrix) |
 
 ## Labs
 
