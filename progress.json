@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T19:37:22.145Z",
+  "generated_at": "2026-12-08T19:36:19.888Z",
   "items": {
     "problem:3": {
       "kind": "problem",
@@ -316,6 +316,19 @@
       "path": "problems/0121-vector-element-wise-sum",
       "first_solved_at": "2026-12-07T19:37:38.532Z",
       "last_pushed_at": "2026-12-07T19:37:38.532Z",
+      "language": "python",
+      "lines": 5
+    },
+    "lab:9": {
+      "kind": "lab",
+      "id": "9",
+      "title": "Design Your Own Activation Function",
+      "difficulty": "easy",
+      "category": "Activation Functions",
+      "url": "https://www.deep-ml.com/labs/9",
+      "path": "labs/0009-design-your-own-activation-function",
+      "first_solved_at": "2026-12-08T19:36:18.905Z",
+      "last_pushed_at": "2026-12-08T19:36:18.905Z",
       "language": "python",
       "lines": 5
     }
