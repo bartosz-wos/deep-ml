@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T19:20:56.555Z",
+  "generated_at": "2026-12-13T19:35:00.630Z",
   "items": {
     "problem:3": {
       "kind": "problem",
@@ -433,6 +433,17 @@
       "path": "math/0015-matrix-decompositions-lu-and-qr",
       "first_solved_at": "2026-12-12T19:20:55.776Z",
       "last_pushed_at": "2026-12-12T19:20:55.776Z"
+    },
+    "math:20": {
+      "kind": "math",
+      "id": "20",
+      "title": "Bayes' Theorem",
+      "difficulty": "medium",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/20",
+      "path": "math/0020-bayes-theorem",
+      "first_solved_at": "2026-12-13T19:35:25.497Z",
+      "last_pushed_at": "2026-12-13T19:35:25.497Z"
     }
   }
 }

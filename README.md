@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**35** solved · 14 problems · 1 labs · 11 math · 9 intuition
+**36** solved · 14 problems · 1 labs · 12 math · 9 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -41,6 +41,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Descriptive Statistics](https://www.deep-ml.com/math-problems/18) | easy | 2026-12-06 | [solution](math/0018-descriptive-statistics) |
 | [Probability Fundamentals](https://www.deep-ml.com/math-problems/19) | easy | 2026-12-06 | [solution](math/0019-probability-fundamentals) |
 | [Vector Operations](https://www.deep-ml.com/math-problems/7) | easy | 2026-12-07 | [solution](math/0007-vector-operations) |
+| [Bayes' Theorem](https://www.deep-ml.com/math-problems/20) | medium | 2026-12-13 | [solution](math/0020-bayes-theorem) |
 | [Covariance and Correlation](https://www.deep-ml.com/math-problems/17) | medium | 2026-12-07 | [solution](math/0017-covariance-and-correlation) |
 | [Determinants and Trace](https://www.deep-ml.com/math-problems/11) | medium | 2026-12-07 | [solution](math/0011-determinants-and-trace) |
 | [Limits of 0/0 Forms and L'Hôpital's Rule](https://www.deep-ml.com/math-problems/961) | medium | 2026-12-06 | [solution](math/0961-limits-of-0-0-forms-and-l-h-pital-s-rule) |
