@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T20:34:56.180Z",
+  "generated_at": "2026-12-30T17:44:10.557Z",
   "items": {
     "problem:3": {
       "kind": "problem",
@@ -466,6 +466,19 @@
       "path": "math/0002-multivariate-calculus",
       "first_solved_at": "2026-12-15T20:35:25.727Z",
       "last_pushed_at": "2026-12-15T20:35:25.727Z"
+    },
+    "problem:299": {
+      "kind": "problem",
+      "id": "299",
+      "title": "Implement Tick Bars Sampling",
+      "difficulty": "medium",
+      "category": "Financial Engineering",
+      "url": "https://www.deep-ml.com/problems/299",
+      "path": "problems/0299-implement-tick-bars-sampling",
+      "first_solved_at": "2026-12-30T17:44:09.815Z",
+      "last_pushed_at": "2026-12-30T17:44:09.815Z",
+      "language": "python",
+      "lines": 22
     }
   }
 }

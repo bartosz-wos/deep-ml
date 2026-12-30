@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**38** solved · 14 problems · 1 labs · 14 math · 9 intuition
+**39** solved · 15 problems · 1 labs · 14 math · 9 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -25,6 +25,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Transpose of a Matrix](https://www.deep-ml.com/problems/2) | easy | 2026-12-08 | [solution](problems/0002-transpose-of-a-matrix) |
 | [Vector Element-wise Sum](https://www.deep-ml.com/problems/121) | easy | 2026-12-07 | [solution](problems/0121-vector-element-wise-sum) |
 | [Calculate Eigenvalues of a Matrix](https://www.deep-ml.com/problems/6) | medium | 2026-12-10 | [solution](problems/0006-calculate-eigenvalues-of-a-matrix) |
+| [Implement Tick Bars Sampling](https://www.deep-ml.com/problems/299) | medium | 2026-12-30 | [solution](problems/0299-implement-tick-bars-sampling) |
 | [Matrix times Matrix ](https://www.deep-ml.com/problems/9) | medium | 2026-12-08 | [solution](problems/0009-matrix-times-matrix) |
 
 ## Labs
